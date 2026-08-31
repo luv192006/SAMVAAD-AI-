@@ -1,0 +1,10 @@
+project_id = "ygiqdmsowrpacgkdjcqz"
+
+[functions.chat]
+verify_jwt = false
+
+[functions.ingest-document]
+verify_jwt = true
+
+[functions.seed-schemes]
+verify_jwt = false
